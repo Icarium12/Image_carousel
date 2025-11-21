@@ -1,0 +1,31 @@
+.frame {
+    border: 1px solid black;
+    height: 45rem;
+    width: 50rem;
+}
+
+img {
+    height: 40rem;
+    width: 45rem;
+}
+
+.left, .right {
+    font-size: xx-large;
+}
+
+.arrows {
+    display: flex;
+
+}
+
+.navigation {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav {
+    border: 1px solid black;
+    height: 2rem;
+    width: 2rem;
+    border-radius: 20px;
+}
